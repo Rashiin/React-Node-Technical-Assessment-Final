@@ -1,0 +1,134 @@
+.cart {
+  margin-top: 100px;
+}
+
+.cart-items-title,
+.cart-items-row {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr 1.5fr 1fr 0.5fr;
+  align-items: center;
+  font-size: max(1vw, 12px);
+  text-align: center;
+}
+
+.cart-items-title {
+  color: gray;
+  font-weight: bold;
+}
+
+.cart-items-row {
+  color: black;
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+.cart-item-img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.cart-item-counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: #fff;
+  border-radius: 50px;
+  padding: 4px 10px;
+  box-shadow: 0 0 6px #00000020;
+}
+
+.cart-item-counter img {
+  width: 25px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.cart-item-counter img:hover {
+  transform: scale(1.1);
+}
+
+.cross {
+  cursor: pointer;
+  font-size: 18px;
+  color: tomato;
+}
+
+.cart-bottom {
+  margin-top: 60px;
+  display: flex;
+  justify-content: space-between;
+  gap: max(12vw, 20px);
+}
+
+.cart-total {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cart-total-detail {
+  display: flex;
+  justify-content: space-between;
+  color: #555;
+}
+
+.total-bold {
+  font-size: 18px;
+}
+
+.cart-total button {
+  border: none;
+  color: white;
+  background-color: tomato;
+  width: max(15vw, 200px);
+  padding: 12px 0px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cart-promocode {
+  flex: 1;
+  color: #555;
+}
+
+.cart-promocode-input {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #eaeaea;
+  border-radius: 4px;
+}
+
+.cart-promocode-input input {
+  background: transparent;
+  border: none;
+  outline: none;
+  padding-left: 10px;
+}
+
+.cart-promocode-input button {
+  width: max(10vw, 150px);
+  padding: 12px 5px;
+  background-color: black;
+  border: none;
+  color: white;
+  border-radius: 4px;
+}
+
+@media (max-width: 750px) {
+  .cart-items-title,
+  .cart-items-row {
+    grid-template-columns: 1fr 1fr;
+    grid-row-gap: 10px;
+  }
+
+  .cart-bottom {
+    flex-direction: column-reverse;
+  }
+}
